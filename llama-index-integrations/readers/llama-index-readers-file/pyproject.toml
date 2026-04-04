@@ -59,7 +59,7 @@ llama-index-core = "^0.10.37.post1"
 # pymupdf is AGPLv3-licensed, so it's optional
 pymupdf = {optional = true, version = "^1.23.21"}
 beautifulsoup4 = "^4.12.3"
-pypdf = "^4.0.1"
+pypdf = ">=4.0.1,<6.0.0"
 striprtf = "^0.0.26"
 
 [tool.poetry.extras]
